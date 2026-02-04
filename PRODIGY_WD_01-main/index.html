@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Navbar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+  <!-- JAVASCRIPT -->
+    <script>
+        function loadHome() {
+                document.getElementById("temp").innerHTML = `
+
+                    <div class="car-card" style="width: 100%; height:600px;">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="Car" style="width: 600px;">
+                    
+                    </div>           
+            `;
+        }
+
+                function loadContact() {
+            document.getElementById("temp").innerHTML = `
+                <h2>Contact</h2>
+                <p>Email: support@carsite.com</p>
+            `;
+        }
+
+
+        function loadAbout() {
+            document.getElementById("temp").innerHTML = `
+                <h2>About Us</h2>
+                <p>We provide premium four wheelers with top performance.</p>
+            `;
+        }
+
+        function Services() {
+            document.getElementById("temp").innerHTML = `
+                <h2>About Us</h2>
+                <p>We provide following services</p>
+            `;
+        }
+
+
+      </script>
+
+<body>
+
+  <nav id="navbar">
+    <ul class="nav-menu">
+      <li><a href="#" onclick="loadHome()">Home</a></li>
+      <li><a href="#" onclick="loadAbout()">About</a></li>
+      <li><a href="#" onclick="Services()">Services</a></li>
+      <li><a href="#" onclick="loadContact()">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Dummy content to enable scrolling -->
+  <div class="content">
+    <div id="temp">
+      </div>
+    <h1>Scroll Down</h1>
+    <p>Keep scrolling to see navbar effect...</p>
+  </div>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
